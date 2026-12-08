@@ -1,0 +1,66 @@
+{
+  "provider_type": "healthchecks",
+  "repository": "certimate-go/plugin-provider-healthchecks-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "5d34092c7c4f78b15475b302a194d2c95ad937ac",
+  "build_run_id": "48041403639",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5820305,
+      "sha256": "32a682a58a5702c11f9d3364282de2597e46a676fa876099a9f34290f3f810f0"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5487270,
+      "sha256": "e98d2d9f8b0ebc6c3bdd1477c88b656dcd7a814ac91f6471e292f5f5af6c6032"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5804990,
+      "sha256": "8c94024b1bbe20348d5b821792dae5a9633d92faab5a4c94c04805daf205031a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5469121,
+      "sha256": "dd37a3fa430da15e1bc8cd9fd9a93f77c22e3f1b155fa18d70343e532df20b90"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5230380,
+      "sha256": "c7f8ee73589332c67f6983a24b7dbdd608577873af27f404e55c3a96550cf184"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5575441,
+      "sha256": "497e2d49874337f175fc321cbbf2a748855ce209028a0fff241269128fcbf55e"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5937144,
+      "sha256": "8ad1d23ea3f0130fce7cb0945ef2926998bad220cb94545878d63ac932398370"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5329846,
+      "sha256": "d07c708ab880b495646d526238b12a7c8f106a118936c7bfd5d3ddc00afc1a3f"
+    }
+  ]
+}
