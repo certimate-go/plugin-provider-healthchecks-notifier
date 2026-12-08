@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "healthchecks",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "signal",
+        "valueType": "select",
+        "labelKey": "plugin.healthchecks.notify.signal",
+        "default": "log",
+        "options": [
+          {
+            "value": "success",
+            "labelKey": "plugin.healthchecks.notify.signal.option.success"
+          },
+          {
+            "value": "fail",
+            "labelKey": "plugin.healthchecks.notify.signal.option.fail"
+          },
+          {
+            "value": "log",
+            "labelKey": "plugin.healthchecks.notify.signal.option.log"
+          }
+        ],
+        "extraKey": "plugin.healthchecks.notify.signal.help"
+      }
+    ]
+  }
+}

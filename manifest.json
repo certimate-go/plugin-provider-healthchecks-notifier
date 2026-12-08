@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "healthchecks",
+  "binary": "healthchecks.exe",
+  "capability": "notify",
+  "description": "Report the configured result to a Healthchecks.io check.",
+  "display_name_key": "plugin.healthchecks.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "healthchecks",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

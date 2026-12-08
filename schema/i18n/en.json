@@ -1,0 +1,10 @@
+{
+  "plugin.healthchecks.name": "Healthchecks.io",
+  "plugin.healthchecks.description": "Report the configured result to a Healthchecks.io check.",
+  "plugin.healthchecks.access.pingUrl": "Check ping URL",
+  "plugin.healthchecks.notify.signal": "Check result",
+  "plugin.healthchecks.notify.signal.option.success": "Success",
+  "plugin.healthchecks.notify.signal.option.fail": "Failure",
+  "plugin.healthchecks.notify.signal.option.log": "Log only",
+  "plugin.healthchecks.notify.signal.help": "Choose the result for this workflow node. The test notification only adds a log entry."
+}

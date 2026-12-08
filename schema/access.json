@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "healthchecks",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "pingUrl",
+        "valueType": "secret",
+        "labelKey": "plugin.healthchecks.access.pingUrl",
+        "required": true,
+        "secret": true
+      }
+    ]
+  }
+}
