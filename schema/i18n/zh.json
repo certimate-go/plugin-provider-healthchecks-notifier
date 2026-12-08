@@ -1,0 +1,10 @@
+{
+  "plugin.healthchecks.name": "Healthchecks.io",
+  "plugin.healthchecks.description": "向 Healthchecks.io 检查项报告所配置的结果。",
+  "plugin.healthchecks.access.pingUrl": "检查项 Ping URL",
+  "plugin.healthchecks.notify.signal": "检查结果",
+  "plugin.healthchecks.notify.signal.option.success": "成功",
+  "plugin.healthchecks.notify.signal.option.fail": "失败",
+  "plugin.healthchecks.notify.signal.option.log": "仅记录",
+  "plugin.healthchecks.notify.signal.help": "为该工作流节点选择检查结果。测试通知只会添加日志。"
+}
